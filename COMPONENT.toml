@@ -1,0 +1,17 @@
+[component]
+name = "setsid"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Run a program in a new session: setsid(2) with EPERM fork fallback, -f/-w/-c controlling-terminal and status-propagation semantics (util-linux setsid port)"
+upstream = ["util-linux"]
+
+[contract]
+provides = ["setsid", "sigmaos-setsid", "session-spawn"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "12 tests green; differential vs util-linux 2.41.3 setsid byte-identical stdout/stderr/rc across 15 invocations"
+next_milestone = "none — flag-complete port"
