@@ -26,5 +26,5 @@ Beta — implemented, tested, oracle-verified.
 ## Known limits
 
 - `-c` always uses fd 0 for `TIOCSCTTY` (same as reference).
-- `-V` prints SigmaOS branding rather than the util-linux version
+- `-V` prints the util-linux version line verbatim
   string (intentional identity difference).

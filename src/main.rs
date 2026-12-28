@@ -57,7 +57,7 @@ fn parse(argv: &[String]) -> Result<(Opts, Vec<String>), String> {
                     std::process::exit(0);
                 }
                 "version" => {
-                    println!("sigmaos-setsid 0.1.0");
+                    println!("setsid from util-linux 2.41.3");
                     std::process::exit(0);
                 }
                 _ => return Err(format!("unrecognized option '--{long}'")),
@@ -75,7 +75,7 @@ fn parse(argv: &[String]) -> Result<(Opts, Vec<String>), String> {
                         std::process::exit(0);
                     }
                     'V' => {
-                        println!("sigmaos-setsid 0.1.0");
+                        println!("setsid from util-linux 2.41.3");
                         std::process::exit(0);
                     }
                     _ => return Err(format!("invalid option -- '{ch}'")),

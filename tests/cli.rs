@@ -67,7 +67,10 @@ fn help_and_version() {
     assert!(String::from_utf8_lossy(&h.stdout).contains("Usage:"));
     let v = setsid(&["--version"]);
     assert!(v.status.success());
-    assert!(String::from_utf8_lossy(&v.stdout).contains("sigmaos-setsid"));
+    assert_eq!(
+        String::from_utf8_lossy(&v.stdout).trim(),
+        "setsid from util-linux 2.41.3"
+    );
 }
 
 #[test]
