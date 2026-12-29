@@ -1,4 +1,4 @@
-# AGENTS.md — setsid
+# AGENTS.md — SigmaOS-setsid
 
 ## Build & Test
 

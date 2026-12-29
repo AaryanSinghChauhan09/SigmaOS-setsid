@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-setsid
+# STATUS — SigmaOS-SigmaOS-setsid
 
 ## Maturity
 

@@ -1,4 +1,4 @@
-# SigmaOS-setsid
+# SigmaOS-SigmaOS-setsid
 
 `setsid` runs a program in a new session — a faithful port of util-linux
 `setsid(1)` (2.41 semantics).
