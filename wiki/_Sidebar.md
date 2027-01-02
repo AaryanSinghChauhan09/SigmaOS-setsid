@@ -1,6 +1,7 @@
 ## SigmaOS-setsid
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-setsid — Development Plan
 - [setsid_Wiki](setsid_Wiki.md) — SigmaOS-setsid Component Wiki
 
 ## Fleet
